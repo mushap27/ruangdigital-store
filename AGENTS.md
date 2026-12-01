@@ -28,3 +28,9 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Store implementation
+- Keep catalog data and Zod schemas in a shared browser-safe module so product cards and checkout use the same values.
+- Use typed route search parameters for product selection and category filtering so reloads preserve the selected view.
+- Keep checkout as an in-memory UI simulation with no network submission or persistence; the confirmation must clearly distinguish it from a paid order.
+- Define store colors, typography, and reusable layout styles in the global design system so all three pages share a consistent appearance.
